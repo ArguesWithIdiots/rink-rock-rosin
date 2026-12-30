@@ -1,0 +1,424 @@
+{
+  "net": [
+    50,
+    10
+  ],
+  "plays": [
+    {
+      "id": "play-01",
+      "level": 1,
+      "start": [
+        50,
+        110
+      ],
+      "receivers": [
+        {
+          "id": "left",
+          "at": [
+            16,
+            54
+          ]
+        },
+        {
+          "id": "right",
+          "at": [
+            84,
+            54
+          ]
+        }
+      ],
+      "defenders": [
+        [
+          33.0,
+          82.0
+        ]
+      ],
+      "solution": "right"
+    },
+    {
+      "id": "play-02",
+      "level": 1,
+      "start": [
+        37,
+        110
+      ],
+      "receivers": [
+        {
+          "id": "left",
+          "at": [
+            16,
+            60
+          ]
+        },
+        {
+          "id": "right",
+          "at": [
+            84,
+            60
+          ]
+        }
+      ],
+      "defenders": [
+        [
+          60.5,
+          85.0
+        ]
+      ],
+      "solution": "left"
+    },
+    {
+      "id": "play-03",
+      "level": 1,
+      "start": [
+        62,
+        110
+      ],
+      "receivers": [
+        {
+          "id": "left",
+          "at": [
+            16,
+            46
+          ]
+        },
+        {
+          "id": "right",
+          "at": [
+            84,
+            46
+          ]
+        }
+      ],
+      "defenders": [
+        [
+          73.0,
+          78.0
+        ]
+      ],
+      "solution": "left"
+    },
+    {
+      "id": "play-04",
+      "level": 1,
+      "start": [
+        46,
+        110
+      ],
+      "receivers": [
+        {
+          "id": "left",
+          "at": [
+            16,
+            67
+          ]
+        },
+        {
+          "id": "right",
+          "at": [
+            84,
+            67
+          ]
+        }
+      ],
+      "defenders": [
+        [
+          31.0,
+          88.5
+        ]
+      ],
+      "solution": "right"
+    },
+    {
+      "id": "play-05",
+      "level": 2,
+      "start": [
+        54,
+        110
+      ],
+      "receivers": [
+        {
+          "id": "left",
+          "at": [
+            16,
+            56
+          ]
+        },
+        {
+          "id": "right",
+          "at": [
+            84,
+            56
+          ]
+        }
+      ],
+      "defenders": [
+        [
+          67.0,
+          33.0
+        ]
+      ],
+      "solution": "left"
+    },
+    {
+      "id": "play-06",
+      "level": 2,
+      "start": [
+        40,
+        110
+      ],
+      "receivers": [
+        {
+          "id": "left",
+          "at": [
+            16,
+            63
+          ]
+        },
+        {
+          "id": "right",
+          "at": [
+            84,
+            63
+          ]
+        }
+      ],
+      "defenders": [
+        [
+          33.0,
+          36.5
+        ]
+      ],
+      "solution": "right"
+    },
+    {
+      "id": "play-07",
+      "level": 2,
+      "start": [
+        63,
+        110
+      ],
+      "receivers": [
+        {
+          "id": "left",
+          "at": [
+            16,
+            48
+          ]
+        },
+        {
+          "id": "right",
+          "at": [
+            84,
+            48
+          ]
+        }
+      ],
+      "defenders": [
+        [
+          33.0,
+          29.0
+        ]
+      ],
+      "solution": "right"
+    },
+    {
+      "id": "play-08",
+      "level": 2,
+      "start": [
+        50,
+        110
+      ],
+      "receivers": [
+        {
+          "id": "left",
+          "at": [
+            16,
+            68
+          ]
+        },
+        {
+          "id": "right",
+          "at": [
+            84,
+            68
+          ]
+        }
+      ],
+      "defenders": [
+        [
+          67.0,
+          39.0
+        ]
+      ],
+      "solution": "left"
+    },
+    {
+      "id": "play-09",
+      "level": 3,
+      "start": [
+        50,
+        110
+      ],
+      "receivers": [
+        {
+          "id": "left",
+          "at": [
+            16,
+            56
+          ]
+        },
+        {
+          "id": "middle",
+          "at": [
+            50,
+            46
+          ]
+        },
+        {
+          "id": "right",
+          "at": [
+            84,
+            56
+          ]
+        }
+      ],
+      "defenders": [
+        [
+          33.0,
+          83.0
+        ],
+        [
+          67.0,
+          33.0
+        ]
+      ],
+      "solution": "middle"
+    },
+    {
+      "id": "play-10",
+      "level": 3,
+      "start": [
+        43,
+        110
+      ],
+      "receivers": [
+        {
+          "id": "left",
+          "at": [
+            16,
+            61
+          ]
+        },
+        {
+          "id": "middle",
+          "at": [
+            50,
+            51
+          ]
+        },
+        {
+          "id": "right",
+          "at": [
+            84,
+            61
+          ]
+        }
+      ],
+      "defenders": [
+        [
+          50.0,
+          30.5
+        ],
+        [
+          63.5,
+          85.5
+        ]
+      ],
+      "solution": "left"
+    },
+    {
+      "id": "play-11",
+      "level": 3,
+      "start": [
+        58,
+        110
+      ],
+      "receivers": [
+        {
+          "id": "left",
+          "at": [
+            16,
+            70
+          ]
+        },
+        {
+          "id": "middle",
+          "at": [
+            50,
+            60
+          ]
+        },
+        {
+          "id": "right",
+          "at": [
+            84,
+            70
+          ]
+        }
+      ],
+      "defenders": [
+        [
+          37.0,
+          90.0
+        ],
+        [
+          50.0,
+          35.0
+        ]
+      ],
+      "solution": "right"
+    },
+    {
+      "id": "play-12",
+      "level": 3,
+      "start": [
+        49,
+        110
+      ],
+      "receivers": [
+        {
+          "id": "left",
+          "at": [
+            16,
+            67
+          ]
+        },
+        {
+          "id": "middle",
+          "at": [
+            50,
+            57
+          ]
+        },
+        {
+          "id": "right",
+          "at": [
+            84,
+            67
+          ]
+        }
+      ],
+      "defenders": [
+        [
+          33.0,
+          38.5
+        ],
+        [
+          66.5,
+          88.5
+        ]
+      ],
+      "solution": "middle"
+    }
+  ]
+}

@@ -1,0 +1,3171 @@
+[
+ {
+  "grid": [
+   ".......S..",
+   "...STEAK..",
+   "....A..A..",
+   "..T.K.STAR",
+   "STAKE..E..",
+   "..S..T.R..",
+   ".SKATE....",
+   ".E...A....",
+   "RATE......",
+   ".T........"
+  ],
+  "rack": "TSRKEA",
+  "targets": [
+   "SKATER",
+   "SKATE",
+   "STEAK",
+   "STAKE",
+   "TAKE",
+   "TASK",
+   "STAR",
+   "RATE",
+   "SEAT",
+   "TEA"
+  ]
+ },
+ {
+  "grid": [
+   "........PLANE",
+   "...L.....A...",
+   "..NET.PLATE..",
+   "...A..E..E...",
+   "...PLANT.....",
+   "..P..N.......",
+   "PLANET.......",
+   "..N..........",
+   "..E..........",
+   "..L.........."
+  ],
+  "rack": "TNEPLA",
+  "targets": [
+   "PLANET",
+   "PLANE",
+   "PLANT",
+   "PANEL",
+   "PLATE",
+   "LATE",
+   "LEAP",
+   "NET",
+   "PEN",
+   "ANT"
+  ]
+ },
+ {
+  "grid": [
+   "....L.",
+   "....I.",
+   "TEN.S.",
+   ".N..T.",
+   ".L..E.",
+   "SILENT",
+   ".S....",
+   ".TILE.",
+   "...I..",
+   "S..N..",
+   "INLET.",
+   "T.I...",
+   ".NEST."
+  ],
+  "rack": "NSTILE",
+  "targets": [
+   "LISTEN",
+   "SILENT",
+   "ENLIST",
+   "INLET",
+   "LINE",
+   "NEST",
+   "TILE",
+   "SIT",
+   "TEN",
+   "LIE"
+  ]
+ },
+ {
+  "grid": [
+   "RAG......",
+   "..E..N..G",
+   ".DANGER.R",
+   "..R..A..A",
+   "...GARDEN",
+   "...R....D",
+   "...A.....",
+   ".RED.....",
+   ".A.END...",
+   ".N.......",
+   ".G.......",
+   ".E......."
+  ],
+  "rack": "ENGARD",
+  "targets": [
+   "GARDEN",
+   "DANGER",
+   "GRAND",
+   "RANGE",
+   "GRADE",
+   "GEAR",
+   "NEAR",
+   "RED",
+   "END",
+   "RAG"
+  ]
+ },
+ {
+  "grid": [
+   "...SEA..",
+   "...T....",
+   "...E.S.R",
+   "...ART.E",
+   "...M.R.S",
+   "....MEAT",
+   "...M.A..",
+   "...ARM..",
+   "...S....",
+   "...TEAMS",
+   "...E....",
+   "STARE..."
+  ],
+  "rack": "TAMRES",
+  "targets": [
+   "STREAM",
+   "MASTER",
+   "STEAM",
+   "STARE",
+   "TEAMS",
+   "REST",
+   "MEAT",
+   "ARM",
+   "ART",
+   "SEA"
+  ]
+ },
+ {
+  "grid": [
+   ".C.S.",
+   ".A.A.",
+   "STALE",
+   "C..T.",
+   "A.C..",
+   "LEAST",
+   "E.S..",
+   "..TEA",
+   "..L..",
+   ".SET.",
+   ".E...",
+   "LACE.",
+   ".T..."
+  ],
+  "rack": "STLACE",
+  "targets": [
+   "CASTLE",
+   "LEAST",
+   "STALE",
+   "SCALE",
+   "LACE",
+   "SEAT",
+   "SALT",
+   "CAT",
+   "SET",
+   "TEA"
+  ]
+ },
+ {
+  "grid": [
+   "L.......",
+   "I.......",
+   "V.L.....",
+   "EVIL....",
+   "R.V....S",
+   "..E.S..I",
+   "..SILVER",
+   "....I...",
+   "....V...",
+   ".LIVE...",
+   ".I..RISE",
+   "VEIL...."
+  ],
+  "rack": "VISELR",
+  "targets": [
+   "SILVER",
+   "LIVER",
+   "LIVES",
+   "VEIL",
+   "SLIVER",
+   "LIVE",
+   "EVIL",
+   "SIR",
+   "LIE",
+   "RISE"
+  ]
+ },
+ {
+  "grid": [
+   ".......R....",
+   "......FIN...",
+   ".....E.D...F",
+   "...FINDER..I",
+   ".F.I.D..E..R",
+   ".E.N....DINE",
+   "FRIEND.....D",
+   ".N.........."
+  ],
+  "rack": "IDEFRN",
+  "targets": [
+   "FRIEND",
+   "FINDER",
+   "FIRED",
+   "RIDE",
+   "FINE",
+   "FERN",
+   "DINE",
+   "END",
+   "FIN",
+   "RED"
+  ]
+ },
+ {
+  "grid": [
+   ".......R.",
+   "......TOE",
+   ".......S.",
+   "......SET",
+   "......T..",
+   "FROST.ORE",
+   "...O..R..",
+   "...FOREST",
+   "...T...O.",
+   "...E.FORT",
+   "...R...T."
+  ],
+  "rack": "TFREOS",
+  "targets": [
+   "FOREST",
+   "SOFTER",
+   "STORE",
+   "FROST",
+   "ROSE",
+   "FORT",
+   "SORT",
+   "TOE",
+   "ORE",
+   "SET"
+  ]
+ },
+ {
+  "grid": [
+   "........W",
+   ".....TIRE",
+   "..WIRE..T",
+   "T.I..NET.",
+   "WIN.R....",
+   "I.T.E....",
+   "N.E.N....",
+   ".WRITE..."
+  ],
+  "rack": "IRTNWE",
+  "targets": [
+   "WINTER",
+   "WRITE",
+   "TIRE",
+   "WIRE",
+   "TWIN",
+   "RENT",
+   "WIN",
+   "WET",
+   "TEN",
+   "NET"
+  ]
+ },
+ {
+  "grid": [
+   ".A......R.",
+   "TRAVEL.EAT",
+   ".T...A..V.",
+   ".....TALE.",
+   ".....E....",
+   ".....REAL.",
+   ".......L.R",
+   ".......T.A",
+   ".....ALERT",
+   ".......R.E"
+  ],
+  "rack": "VELTRA",
+  "targets": [
+   "TRAVEL",
+   "RAVE",
+   "LATER",
+   "ALERT",
+   "ALTER",
+   "REAL",
+   "RATE",
+   "TALE",
+   "EAT",
+   "ART"
+  ]
+ },
+ {
+  "grid": [
+   "........BED",
+   "........R..",
+   ".......DIG.",
+   "........D..",
+   "......BIG..",
+   "......R.E..",
+   "....G.I....",
+   "..B.RIDGE..",
+   "..I.I.E....",
+   "..RIDE.....",
+   "RED........"
+  ],
+  "rack": "IDBRGE",
+  "targets": [
+   "BRIDGE",
+   "RIDGE",
+   "BIG",
+   "BIRD",
+   "RIDE",
+   "GRID",
+   "BRIDE",
+   "DIG",
+   "BED",
+   "RED"
+  ]
+ },
+ {
+  "grid": [
+   "..........R",
+   "AGE...ONE.A",
+   ".O..O.R.A.N",
+   ".NEAR.A.RAG",
+   ".E..G.N.N.E",
+   "....A.G....",
+   "...ANGER..."
+  ],
+  "rack": "GOARNE",
+  "targets": [
+   "ORANGE",
+   "ORGAN",
+   "RANGE",
+   "ANGER",
+   "GONE",
+   "NEAR",
+   "EARN",
+   "AGE",
+   "ONE",
+   "RAG"
+  ]
+ },
+ {
+  "grid": [
+   "..RIG..",
+   "..I.R..",
+   "BIG.I..",
+   "..H.T..",
+   "BIT....",
+   "R..H...",
+   "I..I...",
+   "GIRTH..",
+   "H.I....",
+   "T.BIRTH"
+  ],
+  "rack": "HGITBR",
+  "targets": [
+   "BRIGHT",
+   "RIGHT",
+   "BIRTH",
+   "GIRTH",
+   "GRIT",
+   "BIG",
+   "RIB",
+   "HIT",
+   "BIT",
+   "RIG"
+  ]
+ },
+ {
+  "grid": [
+   "......S.G",
+   "....SIP.R",
+   "......R.I",
+   ".....SIGN",
+   "RIG.S.N..",
+   "I.R.PIG..",
+   "N.I.I....",
+   "G.PIN....",
+   "S........"
+  ],
+  "rack": "SNPRIG",
+  "targets": [
+   "SPRING",
+   "RINGS",
+   "GRIP",
+   "GRIN",
+   "SPIN",
+   "SIGN",
+   "PIN",
+   "SIP",
+   "RIG",
+   "PIG"
+  ]
+ },
+ {
+  "grid": [
+   "T..MAT..",
+   "A..A....",
+   "MARKET..",
+   "E..E....",
+   "...RATE.",
+   ".....E..",
+   "....MARK",
+   "....E...",
+   "....A...",
+   "....TEAM",
+   "......R.",
+   "......M."
+  ],
+  "rack": "EKMART",
+  "targets": [
+   "MARKET",
+   "MAKER",
+   "MEAT",
+   "TAME",
+   "TEAM",
+   "MARK",
+   "RATE",
+   "ARM",
+   "MAT",
+   "TEA"
+  ]
+ },
+ {
+  "grid": [
+   "...PIN",
+   "...I..",
+   ".N.LIP",
+   "LINE..",
+   ".C..P.",
+   "PENCIL",
+   "E...N.",
+   "N.ICE.",
+   "...L..",
+   "...I..",
+   "...P.."
+  ],
+  "rack": "CPIENL",
+  "targets": [
+   "PENCIL",
+   "PINE",
+   "PIN",
+   "PILE",
+   "NICE",
+   "CLIP",
+   "LINE",
+   "ICE",
+   "LIP",
+   "PEN"
+  ]
+ },
+ {
+  "grid": [
+   "..O.CAB.",
+   "..N.A.E.",
+   "BACON.A.",
+   "O.E.E.C.",
+   "N.....O.",
+   "E...CONE",
+   "...B.N..",
+   "...ACE..",
+   "...N...."
+  ],
+  "rack": "BANOCE",
+  "targets": [
+   "BEACON",
+   "BACON",
+   "BONE",
+   "CANE",
+   "ONCE",
+   "CONE",
+   "ACE",
+   "CAB",
+   "BAN",
+   "ONE"
+  ]
+ },
+ {
+  "grid": [
+   ".WOLF.....",
+   "....E.R...",
+   ".FLOW.O...",
+   "...W..L...",
+   "..FLOWER..",
+   "..L....O..",
+   "..E..LOWER",
+   "LOW......."
+  ],
+  "rack": "FEROWL",
+  "targets": [
+   "FLOWER",
+   "LOWER",
+   "WOLF",
+   "FLOW",
+   "ROLE",
+   "FLEW",
+   "OWL",
+   "ROW",
+   "LOW",
+   "FEW"
+  ]
+ },
+ {
+  "grid": [
+   "..TIRED",
+   "....I..",
+   "..C.C..",
+   ".RIDE..",
+   "..D....",
+   "TIE....",
+   "I.RED..",
+   "D......",
+   "EDIT...",
+   "..C....",
+   "CREDIT."
+  ],
+  "rack": "DTCERI",
+  "targets": [
+   "CREDIT",
+   "TIRED",
+   "CIDER",
+   "RIDE",
+   "RICE",
+   "TIDE",
+   "EDIT",
+   "RED",
+   "ICE",
+   "TIE"
+  ]
+ },
+ {
+  "grid": [
+   ".......A.H",
+   ".....CAN.O",
+   ".......CAR",
+   ".......H.N",
+   "A..RAN.O..",
+   "R..A.OAR..",
+   "CORN.R....",
+   "H..C......",
+   "...H......"
+  ],
+  "rack": "CNROAH",
+  "targets": [
+   "ANCHOR",
+   "RANCH",
+   "ARCH",
+   "HORN",
+   "CORN",
+   "CAR",
+   "RAN",
+   "CAN",
+   "OAR",
+   "NOR"
+  ]
+ },
+ {
+  "grid": [
+   "........BEAT",
+   "........E...",
+   "......TASK..",
+   "....B.A.T...",
+   "....ASK.....",
+   "....S.E.....",
+   "..BAKE......",
+   "....E.......",
+   ".SEAT.......",
+   ".E..........",
+   "BAT........."
+  ],
+  "rack": "KSBATE",
+  "targets": [
+   "BASKET",
+   "BAKE",
+   "BEAT",
+   "SEAT",
+   "TAKE",
+   "TASK",
+   "BEST",
+   "ASK",
+   "BAT",
+   "SEA"
+  ]
+ },
+ {
+  "grid": [
+   "CANDLE........",
+   "...E..LACE....",
+   "...A..A..N....",
+   "..CLEAN..DANCE",
+   "..A...DEN.....",
+   "LANE.........."
+  ],
+  "rack": "DLENAC",
+  "targets": [
+   "CANDLE",
+   "CLEAN",
+   "DANCE",
+   "LANE",
+   "DEAL",
+   "LACE",
+   "LAND",
+   "END",
+   "CAN",
+   "DEN"
+  ]
+ },
+ {
+  "grid": [
+   ".RIVER",
+   "D..I..",
+   "RIDE..",
+   "I.I...",
+   "V.RID.",
+   "E.E.I.",
+   "...RED",
+   ".....R",
+   ".....I",
+   ".....V",
+   "..DIVE",
+   ".....R"
+  ],
+  "rack": "VDEIRR",
+  "targets": [
+   "DRIVER",
+   "RIVER",
+   "DRIVE",
+   "RIDE",
+   "DIVE",
+   "DIRE",
+   "RED",
+   "RID",
+   "DIE",
+   "VIE"
+  ]
+ },
+ {
+  "grid": [
+   "....GUN....",
+   ".UNDO.O....",
+   "....U.DRUG.",
+   ".D..R..U.R.",
+   "ROUND..N.O.",
+   ".G.......U.",
+   ".......RUNG",
+   ".........D."
+  ],
+  "rack": "NGRODU",
+  "targets": [
+   "GROUND",
+   "ROUND",
+   "GOURD",
+   "DRUG",
+   "RUNG",
+   "UNDO",
+   "DOG",
+   "RUN",
+   "NOD",
+   "GUN"
+  ]
+ },
+ {
+  "grid": [
+   ".......H.",
+   "......HUT",
+   ".....T.R.",
+   "....HUNT.",
+   "THEN.N...",
+   ".U..RENT.",
+   ".N..U..E.",
+   ".TURN..N.",
+   ".E.......",
+   ".R......."
+  ],
+  "rack": "URHTEN",
+  "targets": [
+   "HUNTER",
+   "HUNT",
+   "HURT",
+   "TURN",
+   "TUNE",
+   "RENT",
+   "THEN",
+   "RUN",
+   "TEN",
+   "HUT"
+  ]
+ },
+ {
+  "grid": [
+   "SIN.....",
+   "A.......",
+   "I.S....S",
+   "LAND...A",
+   "..A..S.N",
+   "..I..AID",
+   "ISLAND..",
+   ".A......",
+   "LID.....",
+   ".D......"
+  ],
+  "rack": "IALSND",
+  "targets": [
+   "ISLAND",
+   "SNAIL",
+   "LAND",
+   "SAND",
+   "SAID",
+   "SAIL",
+   "LID",
+   "SAD",
+   "SIN",
+   "AID"
+  ]
+ },
+ {
+  "grid": [
+   "....T...",
+   "...CAT..",
+   "....K..C",
+   "...JET.A",
+   "...A.E.K",
+   "...C.ATE",
+   "JACK..A.",
+   ".C.E..C.",
+   ".T.T..K."
+  ],
+  "rack": "AEJKTC",
+  "targets": [
+   "JACKET",
+   "TAKE",
+   "CAKE",
+   "TACK",
+   "JACK",
+   "JET",
+   "TEA",
+   "ACT",
+   "CAT",
+   "ATE"
+  ]
+ },
+ {
+  "grid": [
+   "K..T..........",
+   "I..I.K.HIT....",
+   "THIN.I.I.H....",
+   "..N..N.N.I....",
+   "..KNIGHT.NIGHT",
+   ".........K...."
+  ],
+  "rack": "HIKTGN",
+  "targets": [
+   "KNIGHT",
+   "NIGHT",
+   "THINK",
+   "HINT",
+   "KING",
+   "THIN",
+   "HIT",
+   "INK",
+   "TIN",
+   "KIT"
+  ]
+ },
+ {
+  "grid": [
+   "..L...",
+   "DEAR..",
+   "E.D...",
+   "A.DARE",
+   "L.E...",
+   "..RED.",
+   "....A.",
+   ".READ.",
+   ".E....",
+   ".A.E..",
+   ".LEAD.",
+   "...R.."
+  ],
+  "rack": "ADELRD",
+  "targets": [
+   "LADDER",
+   "LEAD",
+   "DEAR",
+   "READ",
+   "REAL",
+   "DARE",
+   "DEAL",
+   "RED",
+   "EAR",
+   "DAD"
+  ]
+ },
+ {
+  "grid": [
+   ".....TEAM",
+   ".......G.",
+   "..M.GAME.",
+   "..E.A..N.",
+   "..ANT..T.",
+   "..N.E....",
+   "MAT......",
+   "A........",
+   "G........",
+   "NAME.....",
+   "E........",
+   "TEN......"
+  ],
+  "rack": "GTEMAN",
+  "targets": [
+   "MAGNET",
+   "AGENT",
+   "MEANT",
+   "GAME",
+   "NAME",
+   "TEAM",
+   "GATE",
+   "ANT",
+   "TEN",
+   "MAT"
+  ]
+ },
+ {
+  "grid": [
+   "......N",
+   "..NUT.A",
+   "....U.T",
+   "....N.U",
+   "....E.R",
+   "...TRUE",
+   "...U...",
+   "...NEAR",
+   ".ATE..U",
+   "..U...N",
+   "EARN...",
+   "..N...."
+  ],
+  "rack": "UTNEAR",
+  "targets": [
+   "NATURE",
+   "TUNER",
+   "TUNE",
+   "TURN",
+   "TRUE",
+   "NEAR",
+   "EARN",
+   "NUT",
+   "RUN",
+   "ATE"
+  ]
+ },
+ {
+  "grid": [
+   "...........T.",
+   "STORY.....TOE",
+   "...O.....O.Y.",
+   "...STORE.YES.",
+   "...E..E..S...",
+   "......SORT...",
+   "......T..E...",
+   "........TRY.."
+  ],
+  "rack": "TYRESO",
+  "targets": [
+   "OYSTER",
+   "STORY",
+   "STORE",
+   "ROSE",
+   "SORT",
+   "TOYS",
+   "REST",
+   "TOE",
+   "YES",
+   "TRY"
+  ]
+ },
+ {
+  "grid": [
+   ".......T.S.",
+   ".....STRAIN",
+   "..RANT.A.N.",
+   "...N.A.I...",
+   "..STIR.N...",
+   "ART........",
+   "..A........",
+   "RAIN.......",
+   "..N........"
+  ],
+  "rack": "SRTAIN",
+  "targets": [
+   "STRAIN",
+   "TRAIN",
+   "RAIN",
+   "STAIN",
+   "STAR",
+   "STIR",
+   "RANT",
+   "ANT",
+   "SIN",
+   "ART"
+  ]
+ },
+ {
+  "grid": [
+   ".......PET",
+   ".....K.O.O",
+   ".....E.K.E",
+   ".....POET.",
+   "POCKET..O.",
+   "O.O...COPE",
+   "T.T......."
+  ],
+  "rack": "OTPECK",
+  "targets": [
+   "POCKET",
+   "COPE",
+   "POET",
+   "POKE",
+   "KEPT",
+   "COT",
+   "TOE",
+   "PET",
+   "POT",
+   "TOP"
+  ]
+ },
+ {
+  "grid": [
+   "......ROCK.",
+   "...COT..O..",
+   "...O.O..R..",
+   "O..R.ROCKET",
+   "ROTE.E....R",
+   "E.......TOE",
+   "..........K"
+  ],
+  "rack": "TOKCRE",
+  "targets": [
+   "ROCKET",
+   "ROCK",
+   "CORE",
+   "TORE",
+   "CORK",
+   "ROTE",
+   "TREK",
+   "TOE",
+   "ORE",
+   "COT"
+  ]
+ },
+ {
+  "grid": [
+   "........S.",
+   "........A.",
+   ".......OIL",
+   "...SIR..L.",
+   ".....ALSO.",
+   ".....I..R.",
+   "...SOLAR..",
+   "...A..I...",
+   "...I..R...",
+   "SOIL......",
+   ".A........",
+   ".R........"
+  ],
+  "rack": "SORLIA",
+  "targets": [
+   "SAILOR",
+   "SOLAR",
+   "SOIL",
+   "RAIL",
+   "SAIL",
+   "OIL",
+   "AIR",
+   "SIR",
+   "OAR",
+   "ALSO"
+  ]
+ },
+ {
+  "grid": [
+   "...R..",
+   ".TEAR.",
+   ".E.T..",
+   "GATE..",
+   "..A..T",
+   "..GEAR",
+   "E....E",
+   "A.G..A",
+   "TARGET",
+   "..E...",
+   "..A...",
+   "..T..."
+  ],
+  "rack": "TATGRE",
+  "targets": [
+   "TARGET",
+   "GREAT",
+   "TREAT",
+   "GEAR",
+   "GATE",
+   "RATE",
+   "TEAR",
+   "TAG",
+   "TEA",
+   "EAT"
+  ]
+ },
+ {
+  "grid": [
+   "......Y....",
+   "...PALE....",
+   "...E..A.L.P",
+   "..EAR.RYE.L",
+   "...R....A.A",
+   "REAL....PAY",
+   "..........E",
+   "......LAYER"
+  ],
+  "rack": "PYLRAE",
+  "targets": [
+   "PLAYER",
+   "LAYER",
+   "PEARL",
+   "PALE",
+   "LEAP",
+   "YEAR",
+   "REAL",
+   "PAY",
+   "RYE",
+   "EAR"
+  ]
+ },
+ {
+  "grid": [
+   "......B.",
+   "TALES.A.",
+   "....LET.",
+   "....A..S",
+   "L...T..T",
+   "A..SEA.A",
+   "SALE...B",
+   "T..A...L",
+   "...TABLE"
+  ],
+  "rack": "TSBLAE",
+  "targets": [
+   "STABLE",
+   "TABLE",
+   "SLATE",
+   "TALES",
+   "LAST",
+   "SEAT",
+   "SALE",
+   "BAT",
+   "LET",
+   "SEA"
+  ]
+ },
+ {
+  "grid": [
+   "..HAT..",
+   "L.A....",
+   "A.LATE.",
+   "WET.A..",
+   "....L..",
+   "...HEAL",
+   "...E...",
+   ".WHALE.",
+   ".E.T...",
+   ".A.....",
+   ".L.....",
+   ".T.....",
+   ".H....."
+  ],
+  "rack": "ETAWLH",
+  "targets": [
+   "WEALTH",
+   "WHALE",
+   "HEAT",
+   "LATE",
+   "TALE",
+   "HALT",
+   "HEAL",
+   "LAW",
+   "WET",
+   "HAT"
+  ]
+ },
+ {
+  "grid": [
+   "..L...",
+   "..E...",
+   "OLD...",
+   ".Y....",
+   "MELODY",
+   "....O.",
+   ".DOME.",
+   "E..O..",
+   "L..D..",
+   "MODEL.",
+   "..Y...",
+   "..E..."
+  ],
+  "rack": "ELYMDO",
+  "targets": [
+   "MELODY",
+   "MODE",
+   "DOME",
+   "MODEL",
+   "OLD",
+   "ELM",
+   "DYE",
+   "LED",
+   "DOE",
+   "LYE"
+  ]
+ },
+ {
+  "grid": [
+   "........R",
+   "........A",
+   "......BAN",
+   "....A.R.C",
+   "..BAR.A.H",
+   "..A.CAN..",
+   "CAR.H....",
+   "R.N......",
+   "A........",
+   "BRANCH..."
+  ],
+  "rack": "RAHBNC",
+  "targets": [
+   "BRANCH",
+   "RANCH",
+   "BARN",
+   "ARCH",
+   "CRAB",
+   "BRAN",
+   "BAN",
+   "BAR",
+   "CAN",
+   "CAR"
+  ]
+ },
+ {
+  "grid": [
+   "C........",
+   "A....RACE",
+   "M......A.",
+   "E......R.",
+   "R...CAME.",
+   "ARM.R....",
+   "..A.EAR..",
+   ".AREA.A..",
+   "..E.M.M.."
+  ],
+  "rack": "AAMECR",
+  "targets": [
+   "CAMERA",
+   "CREAM",
+   "CARE",
+   "CAME",
+   "RACE",
+   "AREA",
+   "MARE",
+   "ARM",
+   "EAR",
+   "RAM"
+  ]
+ },
+ {
+  "grid": [
+   "DEN....",
+   "A......",
+   "N......",
+   "C......",
+   "END....",
+   ".E.....",
+   ".A.....",
+   ".RED...",
+   "...A...",
+   "CRANE..",
+   ".E.C...",
+   "CARE...",
+   ".D.RACE"
+  ],
+  "rack": "ANCRED",
+  "targets": [
+   "DANCER",
+   "DANCE",
+   "CRANE",
+   "NEAR",
+   "CARE",
+   "READ",
+   "RACE",
+   "END",
+   "DEN",
+   "RED"
+  ]
+ },
+ {
+  "grid": [
+   "DIRT.....",
+   "I........",
+   "E......T.",
+   "TIED.R.O.",
+   "..D.TIRED",
+   "..I..D..O",
+   "..TORE..T",
+   "..O......",
+   "..RED...."
+  ],
+  "rack": "IRDOET",
+  "targets": [
+   "EDITOR",
+   "TIRED",
+   "TIED",
+   "RIDE",
+   "DIRT",
+   "TORE",
+   "DIET",
+   "RED",
+   "DOT",
+   "TOE"
+  ]
+ },
+ {
+  "grid": [
+   "...F.....",
+   "...R.....",
+   "...O.....",
+   "...ZERO..",
+   "ZONE..R.O",
+   "...N.FERN",
+   ".....R..E",
+   "....FOE..",
+   "....O....",
+   "..FORE..."
+  ],
+  "rack": "REZONF",
+  "targets": [
+   "FROZEN",
+   "ZONE",
+   "ZERO",
+   "FERN",
+   "FORE",
+   "FRO",
+   "ONE",
+   "ORE",
+   "FOR",
+   "FOE"
+  ]
+ },
+ {
+  "grid": [
+   ".....AIR.",
+   ".....R...",
+   "..GUITAR.",
+   "T.R....A.",
+   "A.I..RUT.",
+   "GUT..U...",
+   ".....GAIT"
+  ],
+  "rack": "IRUGAT",
+  "targets": [
+   "GUITAR",
+   "GAIT",
+   "GRIT",
+   "RAT",
+   "RUT",
+   "TAG",
+   "RUG",
+   "GUT",
+   "AIR",
+   "ART"
+  ]
+ },
+ {
+  "grid": [
+   ".....H...",
+   ".....EAR.",
+   "..HARM...",
+   "..A......",
+   "HAM....H.",
+   "..M.A.RAM",
+   ".HEAR..R.",
+   "..R.MARE."
+  ],
+  "rack": "EMHAMR",
+  "targets": [
+   "HAMMER",
+   "HARM",
+   "HARE",
+   "HEAR",
+   "MARE",
+   "RAM",
+   "ARM",
+   "HAM",
+   "EAR",
+   "HEM"
+  ]
+ },
+ {
+  "grid": [
+   ".S.NICE...",
+   ".ICE.....C",
+   ".T.SIT...E",
+   "SENT.E...N",
+   "I...INSECT",
+   "N.........",
+   "C.........",
+   "E........."
+  ],
+  "rack": "CIENST",
+  "targets": [
+   "INSECT",
+   "SINCE",
+   "SENT",
+   "NEST",
+   "SITE",
+   "CENT",
+   "NICE",
+   "ICE",
+   "TEN",
+   "SIT"
+  ]
+ },
+ {
+  "grid": [
+   "G.....GLEN",
+   "E..JUG.U..",
+   "LUG..LUNGE",
+   "..U..U.G..",
+   "JUNGLE....",
+   "....E.....",
+   "....G....."
+  ],
+  "rack": "NEGJLU",
+  "targets": [
+   "JUNGLE",
+   "LUNG",
+   "GLUE",
+   "LUNGE",
+   "LEG",
+   "JUG",
+   "GUN",
+   "GEL",
+   "LUG",
+   "GLEN"
+  ]
+ },
+ {
+  "grid": [
+   ".P..........",
+   "TOP.........",
+   ".R..........",
+   ".TIP........",
+   "...O...R....",
+   "...TROPIC.T.",
+   "....I..O..R.",
+   ".CROP..TOPIC",
+   "..........P."
+  ],
+  "rack": "TRPOIC",
+  "targets": [
+   "TROPIC",
+   "TOPIC",
+   "PORT",
+   "TRIP",
+   "CROP",
+   "RIOT",
+   "TIP",
+   "POT",
+   "TOP",
+   "RIP"
+  ]
+ },
+ {
+  "grid": [
+   ".L.MELON.",
+   "MOLE.....",
+   ".N.NOEL..",
+   ".E...O..O",
+   "....ONE.M",
+   "......L.E",
+   "....LEMON"
+  ],
+  "rack": "LMNEO",
+  "targets": [
+   "LEMON",
+   "MELON",
+   "LONE",
+   "MOLE",
+   "OMEN",
+   "MEN",
+   "ONE",
+   "ELM",
+   "EON",
+   "NOEL"
+  ]
+ },
+ {
+  "grid": [
+   ".M...L...",
+   "BEAM.ARM.",
+   ".A...M...",
+   ".LAB.BARE",
+   "...L...E.",
+   "...A...A.",
+   "...MARBLE",
+   "...E....A",
+   "........R"
+  ],
+  "rack": "RABLME",
+  "targets": [
+   "MARBLE",
+   "BLAME",
+   "BARE",
+   "BEAM",
+   "LAMB",
+   "MEAL",
+   "REAL",
+   "ARM",
+   "LAB",
+   "EAR"
+  ]
+ },
+ {
+  "grid": [
+   ".RENT....",
+   "...E.....",
+   "...E.....",
+   "TENDER...",
+   "E...N...T",
+   "NET.T.D.R",
+   "....E.E.E",
+   "...TREE.N",
+   "......RED"
+  ],
+  "rack": "RTNEDE",
+  "targets": [
+   "TENDER",
+   "ENTER",
+   "TREND",
+   "NEED",
+   "RENT",
+   "TREE",
+   "DEER",
+   "RED",
+   "NET",
+   "TEN"
+  ]
+ },
+ {
+  "grid": [
+   "ORDER.",
+   "....O.",
+   "....D.",
+   ".BORE.",
+   "...E..",
+   "BORDER",
+   ".R.O.O",
+   "RED..D",
+   "O.....",
+   "BED...",
+   "E....."
+  ],
+  "rack": "BROEDR",
+  "targets": [
+   "BORDER",
+   "ORDER",
+   "BORE",
+   "RODE",
+   "ROBE",
+   "REDO",
+   "RED",
+   "ROD",
+   "BED",
+   "ORE"
+  ]
+ },
+ {
+  "grid": [
+   "......P",
+   "....PEA",
+   "......L",
+   "......A",
+   "......C",
+   "..PLACE",
+   ".P..C..",
+   ".LACE..",
+   ".E.....",
+   "PACE...",
+   "A.A....",
+   "LAP....",
+   "E.E...."
+  ],
+  "rack": "ACAELP",
+  "targets": [
+   "PALACE",
+   "PLACE",
+   "PACE",
+   "PLEA",
+   "PALE",
+   "CAPE",
+   "LACE",
+   "LAP",
+   "PEA",
+   "ACE"
+  ]
+ },
+ {
+  "grid": [
+   ".BAR...",
+   "...A...",
+   ".BAT...",
+   ".I.....",
+   ".TAB...",
+   "R..R...",
+   "I..A...",
+   "BAIT...",
+   ".I.....",
+   ".RABBIT"
+  ],
+  "rack": "AIBRBT",
+  "targets": [
+   "RABBIT",
+   "BAIT",
+   "BRAT",
+   "TAB",
+   "BAR",
+   "RIB",
+   "BIT",
+   "BAT",
+   "RAT",
+   "AIR"
+  ]
+ },
+ {
+  "grid": [
+   ".C........",
+   ".U....R...",
+   "SEE...U...",
+   "E...USER..",
+   "CURE.U..U.",
+   "U....REUSE",
+   "RESCUE..E.",
+   "E........."
+  ],
+  "rack": "REEUSC",
+  "targets": [
+   "RESCUE",
+   "SECURE",
+   "REUSE",
+   "CURE",
+   "SURE",
+   "USER",
+   "SEE",
+   "USE",
+   "RUE",
+   "CUE"
+  ]
+ },
+ {
+  "grid": [
+   "........S.",
+   ".......SET",
+   "........C.",
+   "........R.",
+   ".....TREE.",
+   ".....E..T.",
+   "....SEER..",
+   "....E..E..",
+   "..R.C..S..",
+   "CREST.SEE.",
+   "..S....T..",
+   "..T......."
+  ],
+  "rack": "SECETR",
+  "targets": [
+   "SECRET",
+   "CREST",
+   "RESET",
+   "REST",
+   "TREE",
+   "SEER",
+   "SECT",
+   "SET",
+   "SEE",
+   "TEE"
+  ]
+ },
+ {
+  "grid": [
+   "......S",
+   "...C..O",
+   "...O..C",
+   "..STOCK",
+   "..O..O.",
+   "..T..S.",
+   "...SET.",
+   "...O...",
+   "...C...",
+   "...K.T.",
+   "COKE.O.",
+   "...TOE.",
+   ".....S."
+  ],
+  "rack": "CTKEOS",
+  "targets": [
+   "SOCKET",
+   "STOCK",
+   "SOCK",
+   "COST",
+   "COKE",
+   "SET",
+   "TOE",
+   "COT",
+   "TOES",
+   "SOT"
+  ]
+ },
+ {
+  "grid": [
+   ".....T........",
+   "..UNTIED.TUNED",
+   "T.N..N.I.I....",
+   "UNIT...END....",
+   "N.T....T.E....",
+   "E.E...........",
+   "..DUE........."
+  ],
+  "rack": "DNUEIT",
+  "targets": [
+   "UNITED",
+   "UNTIED",
+   "TUNED",
+   "TUNE",
+   "UNIT",
+   "DIET",
+   "TIDE",
+   "TIN",
+   "END",
+   "DUE"
+  ]
+ },
+ {
+  "grid": [
+   "..........C.",
+   ".........COD",
+   "...RECORD.D.",
+   ".R.E.O..ORE.",
+   "CORD.RODE...",
+   ".D...E......"
+  ],
+  "rack": "OCRDRE",
+  "targets": [
+   "RECORD",
+   "CODE",
+   "RODE",
+   "CORD",
+   "CORE",
+   "RED",
+   "ROD",
+   "ORE",
+   "DOE",
+   "COD"
+  ]
+ },
+ {
+  "grid": [
+   ".......WAR.",
+   "R.DAWN.E...",
+   "E.R..E.A.N.",
+   "DEAR.WARDEN",
+   "..W......A.",
+   "....WANDER."
+  ],
+  "rack": "DERNAW",
+  "targets": [
+   "WANDER",
+   "WARDEN",
+   "DRAW",
+   "DAWN",
+   "DEAR",
+   "NEAR",
+   "WEAR",
+   "WAR",
+   "NEW",
+   "RED"
+  ]
+ },
+ {
+  "grid": [
+   "..E...",
+   "OWNER.",
+   "..D.O.",
+   ".W..D.",
+   "WONDER",
+   ".R....",
+   ".DOWN.",
+   "..W...",
+   "..NOW.",
+   "....O.",
+   "....R.",
+   "..DONE"
+  ],
+  "rack": "DNEWOR",
+  "targets": [
+   "WONDER",
+   "OWNER",
+   "DOWN",
+   "WORD",
+   "RODE",
+   "WORN",
+   "DONE",
+   "END",
+   "NOW",
+   "OWN"
+  ]
+ },
+ {
+  "grid": [
+   "....STIR",
+   "..ART...",
+   "S...A..S",
+   "TAR.R..I",
+   "A.ARTIST",
+   "RAT.....",
+   "..STAIR."
+  ],
+  "rack": "RTAITS",
+  "targets": [
+   "ARTIST",
+   "START",
+   "STAIR",
+   "STAR",
+   "STIR",
+   "RATS",
+   "SIT",
+   "ART",
+   "RAT",
+   "TAR"
+  ]
+ },
+ {
+  "grid": [
+   "....B....",
+   "...LOT...",
+   "....T.LOB",
+   "....TOE.E",
+   "....L.T.L",
+   "...BET..T",
+   "...L.....",
+   ".B.O.....",
+   "BOLT.....",
+   ".T......."
+  ],
+  "rack": "TBLOTE",
+  "targets": [
+   "BOTTLE",
+   "BELT",
+   "BLOT",
+   "BOLT",
+   "LOB",
+   "LOT",
+   "LET",
+   "TOE",
+   "BET",
+   "BOT"
+  ]
+ },
+ {
+  "grid": [
+   ".......R...",
+   "...CARPET..",
+   ".C.A.A.A...",
+   ".R.P.T.C.E.",
+   "CARE...TRAP",
+   ".T.......R.",
+   "PET........",
+   "..R........",
+   "..A........",
+   "..C........",
+   "..E........"
+  ],
+  "rack": "REPTCA",
+  "targets": [
+   "CARPET",
+   "TRACE",
+   "CRATE",
+   "REACT",
+   "CAPE",
+   "CARE",
+   "TRAP",
+   "PET",
+   "RAT",
+   "EAR"
+  ]
+ },
+ {
+  "grid": [
+   ".S...RED.....",
+   ".T.T.E.E.....",
+   ".E.R.SEE.....",
+   "DESERT.RESTED",
+   ".R.E.....E...",
+   "...SEED..T..."
+  ],
+  "rack": "DEREST",
+  "targets": [
+   "DESERT",
+   "RESTED",
+   "STEER",
+   "TREES",
+   "SEED",
+   "REST",
+   "DEER",
+   "RED",
+   "SET",
+   "SEE"
+  ]
+ },
+ {
+  "grid": [
+   "....R",
+   "....E",
+   "....S",
+   "SET.O",
+   "O.O.R",
+   "R.ROT",
+   "TOE..",
+   ".R...",
+   "REST.",
+   "O....",
+   "STORE",
+   "E...."
+  ],
+  "rack": "RESRTO",
+  "targets": [
+   "RESORT",
+   "STORE",
+   "ROSE",
+   "SORT",
+   "REST",
+   "TORE",
+   "TOE",
+   "ROT",
+   "ORE",
+   "SET"
+  ]
+ },
+ {
+  "grid": [
+   "..LOAF..CLAN",
+   "...A.A..O...",
+   "...F.LOAN...",
+   ".....C......",
+   ".....O......",
+   "...CAN......",
+   "...A........",
+   "COAL........",
+   "...FAN......"
+  ],
+  "rack": "LAFOCN",
+  "targets": [
+   "FALCON",
+   "COAL",
+   "LOAF",
+   "LOAN",
+   "CLAN",
+   "CAN",
+   "FAN",
+   "CON",
+   "CALF",
+   "OAF"
+  ]
+ },
+ {
+  "grid": [
+   "...........G.",
+   "..S....GRAPES",
+   "..PAGE.E...A.",
+   "..E.A..AGE.R.",
+   "SEA.PEAR.....",
+   "..R....SPARE."
+  ],
+  "rack": "PSARGE",
+  "targets": [
+   "GRAPES",
+   "GEARS",
+   "SPARE",
+   "SPEAR",
+   "PAGE",
+   "GEAR",
+   "PEAR",
+   "GAP",
+   "AGE",
+   "SEA"
+  ]
+ },
+ {
+  "grid": [
+   ".......SHOT",
+   "....H...O.O",
+   "S...ONSET.N",
+   "T...N.O...E",
+   "O...E.NEST.",
+   "NOTES......",
+   "E...TEN...."
+  ],
+  "rack": "SHEONT",
+  "targets": [
+   "HONEST",
+   "STONE",
+   "NOTES",
+   "ONSET",
+   "TONE",
+   "NEST",
+   "SHOT",
+   "SON",
+   "TEN",
+   "HOT"
+  ]
+ },
+ {
+  "grid": [
+   ".........V.",
+   ".......VEIN",
+   ".....I.E.E.",
+   ".....NET...",
+   ".....V.....",
+   ".....I.....",
+   ".....TEN...",
+   "..VINE.....",
+   "TIE........",
+   "..N........",
+   "..TIN......"
+  ],
+  "rack": "VITNEI",
+  "targets": [
+   "INVITE",
+   "VEIN",
+   "VINE",
+   "VENT",
+   "VIE",
+   "NET",
+   "TEN",
+   "TIE",
+   "TIN",
+   "VET"
+  ]
+ },
+ {
+  "grid": [
+   "..J.JIG..",
+   "..A.I.A..",
+   "..WIG.SAW",
+   "WAS.S...A",
+   "....A.SAG",
+   "..JAW...."
+  ],
+  "rack": "WIGASJ",
+  "targets": [
+   "JIGSAW",
+   "JAWS",
+   "WIG",
+   "WAG",
+   "SAW",
+   "GAS",
+   "JIG",
+   "SAG",
+   "JAW",
+   "WAS"
+  ]
+ },
+ {
+  "grid": [
+   "...NET.......",
+   ".....I..K....",
+   "KITTEN..INK..",
+   "I.E..TENT.N..",
+   "N.N.....E.I..",
+   "..........TIE"
+  ],
+  "rack": "TEINTK",
+  "targets": [
+   "KITTEN",
+   "KITE",
+   "KNIT",
+   "TENT",
+   "TINT",
+   "NET",
+   "TEN",
+   "TIE",
+   "INK",
+   "KIN"
+  ]
+ },
+ {
+  "grid": [
+   "LEARN.N...N",
+   "A.N...E.R.E",
+   "N.T...ALERT",
+   "E.LATER.N..",
+   "..E.E...T..",
+   "EAR.N......"
+  ],
+  "rack": "LNTRAE",
+  "targets": [
+   "ANTLER",
+   "LEARN",
+   "LATER",
+   "ALERT",
+   "LANE",
+   "NEAR",
+   "RENT",
+   "TEN",
+   "EAR",
+   "NET"
+  ]
+ },
+ {
+  "grid": [
+   "...........H.",
+   "...........O.",
+   "...........M.",
+   ".......MOTHER",
+   ".......O.O...",
+   "...OTHER.E...",
+   "T...E..E.....",
+   "H.HERO.......",
+   "E.O.M........",
+   "MET.........."
+  ],
+  "rack": "MTROHE",
+  "targets": [
+   "MOTHER",
+   "OTHER",
+   "HOME",
+   "MORE",
+   "HERO",
+   "TERM",
+   "THEM",
+   "HOT",
+   "TOE",
+   "MET"
+  ]
+ },
+ {
+  "grid": [
+   ".......M.",
+   ".......E.",
+   "B......N.",
+   "U.....RUM",
+   "RUB.N.U..",
+   "N.U.U.N..",
+   "..NUMBER.",
+   "....B..U.",
+   ".....MEN."
+  ],
+  "rack": "NEMUBR",
+  "targets": [
+   "NUMBER",
+   "BURN",
+   "NUMB",
+   "MENU",
+   "RUB",
+   "RUM",
+   "BUN",
+   "RUN",
+   "MEN",
+   "RUNE"
+  ]
+ },
+ {
+  "grid": [
+   "INTO.POT....",
+   "..O.P.N....P",
+   "..POINT..T.I",
+   "....N.OPTION",
+   "..NOT....P.."
+  ],
+  "rack": "NIOTOP",
+  "targets": [
+   "OPTION",
+   "POINT",
+   "INTO",
+   "ONTO",
+   "PINT",
+   "NOT",
+   "TIP",
+   "TOP",
+   "PIN",
+   "POT"
+  ]
+ },
+ {
+  "grid": [
+   "......T.",
+   "......I.",
+   "...PAIR.",
+   "...I..E.",
+   "...RAT..",
+   "A..A....",
+   "I..TAPE.",
+   "RIPE.I.T",
+   "....TEAR",
+   ".......A",
+   ".......P"
+  ],
+  "rack": "EPRIAT",
+  "targets": [
+   "PIRATE",
+   "PAIR",
+   "RIPE",
+   "TIRE",
+   "TRAP",
+   "TAPE",
+   "TEAR",
+   "PIE",
+   "AIR",
+   "RAT"
+  ]
+ },
+ {
+  "grid": [
+   "SEA...ROSE",
+   ".A....E...",
+   ".R..N.A.O.",
+   ".NOSE.S.N.",
+   "....AROSE.",
+   ".SOAR.N...",
+   ".O........",
+   ".N........"
+  ],
+  "rack": "OANRSE",
+  "targets": [
+   "REASON",
+   "AROSE",
+   "NEAR",
+   "NOSE",
+   "ROSE",
+   "EARN",
+   "SOAR",
+   "SON",
+   "SEA",
+   "ONE"
+  ]
+ },
+ {
+  "grid": [
+   "......RISE",
+   "........I.",
+   "........N.",
+   "......RIG.",
+   "......E.E.",
+   "......SIR.",
+   "R...S.I...",
+   "I.REIGN...",
+   "N.I.G.....",
+   "SIN.N.....",
+   "E.G......."
+  ],
+  "rack": "NIESRG",
+  "targets": [
+   "SINGER",
+   "REIGN",
+   "RINSE",
+   "RESIN",
+   "RING",
+   "RISE",
+   "SIGN",
+   "SIN",
+   "SIR",
+   "RIG"
+  ]
+ },
+ {
+  "grid": [
+   "...H...",
+   "...E...",
+   "..HAT..",
+   ".D.R...",
+   "EARTH..",
+   ".R.....",
+   "HEAT...",
+   "E..H..T",
+   "A.TRADE",
+   "R..E..A",
+   "D..A...",
+   ".RED..."
+  ],
+  "rack": "AETRDH",
+  "targets": [
+   "THREAD",
+   "HEART",
+   "EARTH",
+   "TRADE",
+   "HEARD",
+   "DARE",
+   "HEAT",
+   "HAT",
+   "TEA",
+   "RED"
+  ]
+ },
+ {
+  "grid": [
+   "U....G.",
+   "R....U.",
+   "G..TEN.",
+   "E..U...",
+   "N..N...",
+   "TRUE...",
+   ".U.....",
+   ".NUT...",
+   ".G.U...",
+   "...RENT",
+   ".RUN..."
+  ],
+  "rack": "UETRGN",
+  "targets": [
+   "URGENT",
+   "TUNE",
+   "TURN",
+   "TRUE",
+   "RENT",
+   "RUNG",
+   "NUT",
+   "GUN",
+   "TEN",
+   "RUN"
+  ]
+ },
+ {
+  "grid": [
+   ".V..COT.",
+   ".O....O.",
+   ".T.COVER",
+   "VETO.E..",
+   "...R.C..",
+   "COVE.T.V",
+   ".....O.E",
+   ".....ROT"
+  ],
+  "rack": "VOCETR",
+  "targets": [
+   "VECTOR",
+   "VETO",
+   "CORE",
+   "VOTE",
+   "COVER",
+   "COVE",
+   "COT",
+   "ROT",
+   "VET",
+   "TOE"
+  ]
+ },
+ {
+  "grid": [
+   "..WIDOW...W",
+   "W.I...O.O.I",
+   "ION...NOW.N",
+   "N.DOWN..NOD",
+   "..........O",
+   "..........W"
+  ],
+  "rack": "DNIWOW",
+  "targets": [
+   "WINDOW",
+   "WIND",
+   "DOWN",
+   "WON",
+   "WIDOW",
+   "OWN",
+   "NOW",
+   "WIN",
+   "NOD",
+   "ION"
+  ]
+ },
+ {
+  "grid": [
+   "....Z.R..",
+   "....ERA..",
+   "....B.Z.A",
+   "....R.EAR",
+   "...BAR..E",
+   "...R.....",
+   ".BEAR....",
+   ".R.Z.....",
+   "BARE....."
+  ],
+  "rack": "RAEZB",
+  "targets": [
+   "ZEBRA",
+   "BARE",
+   "BEAR",
+   "BRA",
+   "EAR",
+   "BAR",
+   "ARE",
+   "ERA",
+   "RAZE",
+   "BRAZE"
+  ]
+ },
+ {
+  "grid": [
+   "....L.",
+   "...MAN",
+   "....N.",
+   "..MAD.",
+   "...L.O",
+   "...M.L",
+   "..LOAD",
+   ".L.N..",
+   "MOLD..",
+   ".A....",
+   ".NOD..",
+   "...A..",
+   "...M.."
+  ],
+  "rack": "NOMADL",
+  "targets": [
+   "ALMOND",
+   "LOAD",
+   "LOAN",
+   "LAND",
+   "MOLD",
+   "OLD",
+   "MAN",
+   "MAD",
+   "NOD",
+   "DAM"
+  ]
+ },
+ {
+  "grid": [
+   "N..B..",
+   "O..U.B",
+   "TOUT.U",
+   "...T.N",
+   "...OUT",
+   ".BUN..",
+   ".O....",
+   ".U....",
+   ".TUB..",
+   "...U..",
+   "...TON"
+  ],
+  "rack": "NUTBTO",
+  "targets": [
+   "BUTTON",
+   "BUNT",
+   "BOUT",
+   "TOUT",
+   "TON",
+   "BUT",
+   "TUB",
+   "NOT",
+   "BUN",
+   "OUT"
+  ]
+ },
+ {
+  "grid": [
+   "............S.",
+   "ANGEL...S.LEAN",
+   "....ANGLE.E.L.",
+   "GLEAN.A.ANGLES",
+   "....E.S......."
+  ],
+  "rack": "ASNGEL",
+  "targets": [
+   "ANGLES",
+   "ANGEL",
+   "ANGLE",
+   "GLEAN",
+   "LANE",
+   "SALE",
+   "LEAN",
+   "GAS",
+   "LEG",
+   "SEA"
+  ]
+ },
+ {
+  "grid": [
+   "COT.....",
+   "O.......",
+   "R.......",
+   "DOT.ROD.",
+   "..O.O...",
+   ".DOCTOR.",
+   ".O....O.",
+   ".C..DOOR",
+   "......T."
+  ],
+  "rack": "TDOCRO",
+  "targets": [
+   "DOCTOR",
+   "DOOR",
+   "ROOT",
+   "CORD",
+   "DOC",
+   "DOT",
+   "ROD",
+   "ROT",
+   "COT",
+   "TOO"
+  ]
+ },
+ {
+  "grid": [
+   ".MERE",
+   "....M",
+   "..RIP",
+   "....I",
+   "..P.R",
+   "PRIME",
+   "E.E..",
+   "E....",
+   "RIPE.",
+   "..I..",
+   "IRE..",
+   "..RIM"
+  ],
+  "rack": "MEIEPR",
+  "targets": [
+   "EMPIRE",
+   "PRIME",
+   "PEER",
+   "RIPE",
+   "PIER",
+   "MERE",
+   "RIM",
+   "PIE",
+   "IRE",
+   "RIP"
+  ]
+ },
+ {
+  "grid": [
+   "......FIG",
+   "...FIRE.I",
+   "......R.N",
+   "...GRIN..",
+   "....I....",
+   "..FINGER.",
+   "..I.G....",
+   "FINE.....",
+   "I.E......",
+   "N.R......"
+  ],
+  "rack": "RGNFEI",
+  "targets": [
+   "FINGER",
+   "FINER",
+   "RING",
+   "FIRE",
+   "GRIN",
+   "FINE",
+   "FERN",
+   "FIN",
+   "FIG",
+   "GIN"
+  ]
+ },
+ {
+  "grid": [
+   ".T...L..",
+   "GENTLE..",
+   ".N.E.GEL",
+   "..LET.E.",
+   "..E...L.",
+   "..NET...",
+   "GET....."
+  ],
+  "rack": "GELTEN",
+  "targets": [
+   "GENTLE",
+   "GET",
+   "NET",
+   "TEN",
+   "LET",
+   "LEG",
+   "GEL",
+   "TEE",
+   "EEL",
+   "LENT"
+  ]
+ },
+ {
+  "grid": [
+   "...H..",
+   ".D.A..",
+   "LEND..",
+   ".A....",
+   ".LEAD.",
+   "....E.",
+   "..HAND",
+   "..A...",
+   "LANE..",
+   "A.D...",
+   "N.L...",
+   "D.END."
+  ],
+  "rack": "DLHANE",
+  "targets": [
+   "HANDLE",
+   "HAND",
+   "LAND",
+   "LANE",
+   "LEAD",
+   "LEND",
+   "DEAL",
+   "DEN",
+   "END",
+   "HAD"
+  ]
+ },
+ {
+  "grid": [
+   "......MEN",
+   "....I...I",
+   "....N.M.C",
+   "....C.ICE",
+   "...COIN..",
+   "..C.M.E..",
+   ".COME....",
+   "..N......",
+   "ONE......",
+   "N........",
+   "C........",
+   "E........"
+  ],
+  "rack": "MEICON",
+  "targets": [
+   "INCOME",
+   "COME",
+   "COIN",
+   "MINE",
+   "NICE",
+   "ONCE",
+   "CONE",
+   "ICE",
+   "MEN",
+   "ONE"
+  ]
+ },
+ {
+  "grid": [
+   "...........D",
+   "........DARE",
+   "........R..A",
+   "MADE.ARMED.R",
+   "A..A..E.A...",
+   "D..READ.MARE"
+  ],
+  "rack": "AMRED",
+  "targets": [
+   "DREAM",
+   "ARMED",
+   "READ",
+   "DEAR",
+   "MADE",
+   "MARE",
+   "DARE",
+   "EAR",
+   "MAD",
+   "RED"
+  ]
+ },
+ {
+  "grid": [
+   "KIDNEY.",
+   "E....E.",
+   "Y..DENY",
+   "....N..",
+   ".KIND..",
+   "..N....",
+   "..KID..",
+   "....I..",
+   "....N..",
+   "..DIE.."
+  ],
+  "rack": "DEKYIN",
+  "targets": [
+   "KIDNEY",
+   "KIND",
+   "DENY",
+   "DINE",
+   "INK",
+   "KEY",
+   "KID",
+   "END",
+   "YEN",
+   "DIE"
+  ]
+ },
+ {
+  "grid": [
+   ".GEL....",
+   "...E.LEG",
+   "THEN.E..",
+   "H..TEN..",
+   "E....GET",
+   "...NET..",
+   ".....HEN"
+  ],
+  "rack": "TEHLGN",
+  "targets": [
+   "LENGTH",
+   "THEN",
+   "LENT",
+   "GET",
+   "GEL",
+   "LEG",
+   "HEN",
+   "TEN",
+   "NET",
+   "THE"
+  ]
+ },
+ {
+  "grid": [
+   "..P...",
+   "..A..P",
+   "..I..I",
+   "..RISE",
+   "....P.",
+   "...EAR",
+   ".P..R.",
+   ".RIPE.",
+   ".A.E..",
+   ".I.AIR",
+   ".S.R..",
+   "SEA..."
+  ],
+  "rack": "IRAEPS",
+  "targets": [
+   "PRAISE",
+   "RISE",
+   "PAIR",
+   "SPARE",
+   "RIPE",
+   "PEAR",
+   "AIR",
+   "PIE",
+   "EAR",
+   "SEA"
+  ]
+ },
+ {
+  "grid": [
+   ".......T",
+   ".......O",
+   "....I..N",
+   "....CONE",
+   ".NICE.O.",
+   ".O....T.",
+   ".T.ONCE.",
+   ".I.N.O..",
+   ".C.E.I..",
+   "TEN..N.."
+  ],
+  "rack": "NECOIT",
+  "targets": [
+   "NOTICE",
+   "ONCE",
+   "NOTE",
+   "TONE",
+   "NICE",
+   "COIN",
+   "CONE",
+   "ICE",
+   "ONE",
+   "TEN"
+  ]
+ },
+ {
+  "grid": [
+   ".......S",
+   "...S.T.I",
+   "..SPRINT",
+   "...I.N..",
+   "PRINT...",
+   "I...R...",
+   "N.S.I...",
+   "..TIP...",
+   "..I.....",
+   "STRIP..."
+  ],
+  "rack": "PTRSIN",
+  "targets": [
+   "SPRINT",
+   "PRINT",
+   "STRIP",
+   "SPIN",
+   "TRIP",
+   "STIR",
+   "SIT",
+   "TIN",
+   "PIN",
+   "TIP"
+  ]
+ },
+ {
+  "grid": [
+   ".....SENT",
+   ".TOES..O.",
+   ".O..E..S.",
+   ".N.STONE.",
+   "TEN...O..",
+   "..E...T..",
+   "..SON.E..",
+   "..T...S.."
+  ],
+  "rack": "TOENS",
+  "targets": [
+   "STONE",
+   "NOTES",
+   "TONE",
+   "NEST",
+   "SENT",
+   "NOSE",
+   "TOES",
+   "SON",
+   "SET",
+   "TEN"
+  ]
+ },
+ {
+  "grid": [
+   "DEER...",
+   ".A.....",
+   ".RED...",
+   "...E...",
+   "...A...",
+   ".RARE..",
+   ".E.....",
+   ".E..R..",
+   ".DARE..",
+   "..R.A..",
+   ".READER"
+  ],
+  "rack": "AEDRER",
+  "targets": [
+   "READER",
+   "READ",
+   "DEAR",
+   "DEER",
+   "RARE",
+   "REED",
+   "DARE",
+   "RED",
+   "EAR",
+   "ARE"
+  ]
+ },
+ {
+  "grid": [
+   "..A........",
+   "..D........",
+   ".ADS...SALE",
+   "...A.SEA.A.",
+   "LEAD.E.D.D.",
+   "...DEAL....",
+   "...L.L.....",
+   "...E......."
+  ],
+  "rack": "EDSLAD",
+  "targets": [
+   "SADDLE",
+   "LEAD",
+   "DEAL",
+   "SALE",
+   "SEAL",
+   "ADS",
+   "SAD",
+   "LAD",
+   "SEA",
+   "ADD"
+  ]
+ },
+ {
+  "grid": [
+   "..S..NEST.",
+   "..T..O..O.",
+   "..O..STONE",
+   "..LONE..E.",
+   "..E.O.....",
+   "SON.TEN...",
+   "....E.....",
+   "....SET..."
+  ],
+  "rack": "TSEONL",
+  "targets": [
+   "STOLEN",
+   "STONE",
+   "NOTES",
+   "LONE",
+   "NEST",
+   "NOSE",
+   "TONE",
+   "SON",
+   "TEN",
+   "SET"
+  ]
+ },
+ {
+  "grid": [
+   "M.....",
+   "E.HIS.",
+   "SHE...",
+   "H.MICE",
+   "....H.",
+   "..C.I.",
+   "..H.M.",
+   "C.ICE.",
+   "HIM...",
+   "I.E...",
+   "..S..."
+  ],
+  "rack": "MHECSI",
+  "targets": [
+   "CHIMES",
+   "CHIME",
+   "MICE",
+   "MESH",
+   "ICE",
+   "HIM",
+   "SHE",
+   "HIS",
+   "HEM",
+   "CHI"
+  ]
+ },
+ {
+  "grid": [
+   "......VALE",
+   "..ALL.E...",
+   "...E..A...",
+   "...VALLEY.",
+   "ALLY.E..E.",
+   "....LAY.L.",
+   ".......ALE"
+  ],
+  "rack": "VLLEYA",
+  "targets": [
+   "VALLEY",
+   "VALE",
+   "ALLY",
+   "LEVY",
+   "YELL",
+   "LAY",
+   "ALL",
+   "ALE",
+   "LEA",
+   "VEAL"
+  ]
+ },
+ {
+  "grid": [
+   "T......",
+   "A......",
+   "LAW....",
+   "L.EAT..",
+   "..T.A.W",
+   "....L.A",
+   "...WELL",
+   "...A..L",
+   "...LATE",
+   "TELL..T"
+  ],
+  "rack": "TALWEL",
+  "targets": [
+   "WALLET",
+   "WALL",
+   "WELL",
+   "TELL",
+   "TALL",
+   "TALE",
+   "LATE",
+   "LAW",
+   "WET",
+   "EAT"
+  ]
+ },
+ {
+  "grid": [
+   ".C.....",
+   ".A.COIN",
+   "INTO...",
+   "...ACT.",
+   ".ANT.A.",
+   ".....C.",
+   ".ACTION",
+   "..A....",
+   "..TIN.."
+  ],
+  "rack": "CNIATO",
+  "targets": [
+   "ACTION",
+   "COAT",
+   "COIN",
+   "INTO",
+   "TACO",
+   "ANT",
+   "CAN",
+   "ACT",
+   "CAT",
+   "TIN"
+  ]
+ },
+ {
+  "grid": [
+   "....KNOB",
+   ".......O",
+   "..ROB..R",
+   "....ROBE",
+   "..B.O.O.",
+   "..R.K.N.",
+   "..ORE.E.",
+   "B.K.N...",
+   "ONE.....",
+   "R.......",
+   "N......."
+  ],
+  "rack": "OEBRKN",
+  "targets": [
+   "BROKEN",
+   "BROKE",
+   "BONE",
+   "BORN",
+   "ROBE",
+   "KNOB",
+   "BORE",
+   "ONE",
+   "ORE",
+   "ROB"
+  ]
+ },
+ {
+  "grid": [
+   "....S..L",
+   "....I..I",
+   "..SINGLE",
+   "..L..E..",
+   "..I..LEG",
+   "LINES...",
+   "E.G.I...",
+   "N...G...",
+   "S.SING.."
+  ],
+  "rack": "ELNIGS",
+  "targets": [
+   "SINGLE",
+   "LINES",
+   "SLING",
+   "SING",
+   "LENS",
+   "SIGN",
+   "LEG",
+   "SIN",
+   "GEL",
+   "LIE"
+  ]
+ },
+ {
+  "grid": [
+   "......B.D.",
+   "...BLUE.U.",
+   "D...O.DUEL",
+   "O.B.U....O",
+   "U.OLD....B",
+   "B.L......E",
+   "LED.......",
+   "E........."
+  ],
+  "rack": "EBLOUD",
+  "targets": [
+   "DOUBLE",
+   "BLUE",
+   "LOUD",
+   "BOLD",
+   "LOBE",
+   "DUEL",
+   "DUE",
+   "BED",
+   "OLD",
+   "LED"
+  ]
+ },
+ {
+  "grid": [
+   ".......T.",
+   ".......A.",
+   ".....SAND",
+   ".....A..A",
+   "STRAND..R",
+   "..A.....T",
+   ".STAR....",
+   ".T.N.....",
+   "RANT.....",
+   ".N.......",
+   ".D......."
+  ],
+  "rack": "DATRNS",
+  "targets": [
+   "STRAND",
+   "STAND",
+   "SAND",
+   "STAR",
+   "RANT",
+   "DART",
+   "RAT",
+   "SAD",
+   "ANT",
+   "TAN"
+  ]
+ },
+ {
+  "grid": [
+   ".............F",
+   "..........L..I",
+   "........FLIGHT",
+   "..........F...",
+   "..FIG..FLIT...",
+   "....I...I.....",
+   ".H..FIGHT.....",
+   "LIGHT.........",
+   ".T............"
+  ],
+  "rack": "HIFTGL",
+  "targets": [
+   "FLIGHT",
+   "LIGHT",
+   "FIGHT",
+   "GIFT",
+   "LIFT",
+   "FIT",
+   "HIT",
+   "FIG",
+   "LIT",
+   "FLIT"
+  ]
+ },
+ {
+  "grid": [
+   "DOG.LONG.G",
+   "..O..L.O.O",
+   "..LEND.N.L",
+   "..D....END",
+   "..E.......",
+   "DONE......",
+   "E.........",
+   "N........."
+  ],
+  "rack": "GNEDLO",
+  "targets": [
+   "GOLDEN",
+   "LONG",
+   "GONE",
+   "GOLD",
+   "DONE",
+   "LEND",
+   "OLD",
+   "END",
+   "DEN",
+   "DOG"
+  ]
+ },
+ {
+  "grid": [
+   ".....E..",
+   "..HEEL..",
+   "..E..M.M",
+   "T.LET..E",
+   "HEM....E",
+   "E.E.MELT",
+   "M.TEE...",
+   "....T..."
+  ],
+  "rack": "HMELET",
+  "targets": [
+   "HELMET",
+   "MELT",
+   "MEET",
+   "THEM",
+   "HEEL",
+   "TEE",
+   "MET",
+   "LET",
+   "HEM",
+   "ELM"
+  ]
+ },
+ {
+  "grid": [
+   "....M..M..",
+   "C.T.A..A..",
+   "A.IMPACT.P",
+   "TAP...A..I",
+   "......PACT",
+   "........A.",
+   "........M.",
+   "........P."
+  ],
+  "rack": "TMPACI",
+  "targets": [
+   "IMPACT",
+   "PACT",
+   "CAMP",
+   "TAP",
+   "PIT",
+   "MAP",
+   "CAP",
+   "CAT",
+   "TIP",
+   "MAT"
+  ]
+ },
+ {
+  "grid": [
+   "...MUM.S",
+   ".....U.U",
+   ".....SUM",
+   "R.SURE.M",
+   "USE....E",
+   "M.R.USER",
+   ".SUE....",
+   "..M....."
+  ],
+  "rack": "ESRMUM",
+  "targets": [
+   "SUMMER",
+   "MUSE",
+   "USER",
+   "SUM",
+   "RUM",
+   "SUE",
+   "USE",
+   "MUM",
+   "SURE",
+   "SERUM"
+  ]
+ }
+]

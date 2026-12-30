@@ -1,0 +1,15 @@
+node_modules/
+dist/
+test-results/
+playwright-report/
+sound-source/
+.wrangler/
+.codex*/
+.agents/
+.aws/
+.env*
+.dev.vars*
+*.log
+*.zip
+home-wifi.png
+tablet-preview.png

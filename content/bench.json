@@ -1,0 +1,7 @@
+{
+ "projects":[
+   {"id":"violin","name":"Violin portrait","parts":[{"id":"body","label":"Body finish","choices":["Honey maple","Deep amber"]},{"id":"trim","label":"Border inlay","choices":["Fine line","Double line"]},{"id":"bow","label":"Bow position","choices":["Alongside","Across the strings"]}]},
+   {"id":"badge","name":"Hockey crest","parts":[{"id":"base","label":"Crest shape","choices":["Round","Shield"]},{"id":"emblem","label":"Emblem","choices":["Crossed sticks","Flying puck"]},{"id":"border","label":"Border","choices":["Braided","Ridged"]}]},
+   {"id":"case","name":"Violin case","parts":[{"id":"shell","label":"Case shape","choices":["Contoured","Oblong"]},{"id":"lining","label":"Lining","choices":["Quilted blue","Pleated red"]},{"id":"detail","label":"Accessory","choices":["Rosin box","Folded cloth"]}]}
+ ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "rink-and-rosin",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "desktop": "node --experimental-strip-types deploy/desktop.mjs",
+    "dev": "vite",
+    "check": "tsc --noEmit && node content/check-content.mjs",
+    "test": "node --experimental-strip-types tests/game.test.mjs",
+    "build": "npm run check && vite build && node deploy/worker.mjs",
+    "preview": "vite preview",
+    "test:e2e": "playwright test"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.66.1",
+    "@resvg/resvg-js": "^2.6.2",
+    "@types/node": "^24.19.5",
+    "an-array-of-english-words": "^2.0.0",
+    "prettier": "^3.10.3",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.8",
+    "wrangler": "4.131.0"
+  }
+}

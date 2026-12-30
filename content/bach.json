@@ -1,0 +1,226 @@
+{
+  "cards": [
+    {
+      "id": "prelude",
+      "bwv": 1006,
+      "prompt": "What opens the E major Partita?",
+      "choices": [
+        "Preludio",
+        "Gigue"
+      ],
+      "answer": "Preludio",
+      "note": "The Preludio opens the work. The Gigue closes it."
+    },
+    {
+      "id": "chaconne",
+      "bwv": 1004,
+      "prompt": "Which partita ends with the Chaconne?",
+      "choices": [
+        "E major",
+        "D minor"
+      ],
+      "answer": "D minor",
+      "note": "The Chaconne is the fifth movement of Partita No. 2 in D minor."
+    },
+    {
+      "id": "adagio",
+      "bwv": 1001,
+      "prompt": "Which movement opens the G minor Sonata?",
+      "choices": [
+        "Presto",
+        "Adagio"
+      ],
+      "answer": "Adagio",
+      "note": "The Adagio begins the sonata. The Presto brings it to a close."
+    },
+    {
+      "id": "gavotte",
+      "bwv": 1006,
+      "prompt": "Where would you find the Gavotte en Rondeau?",
+      "choices": [
+        "Partita No. 3",
+        "Sonata No. 1"
+      ],
+      "answer": "Partita No. 3",
+      "note": "The Gavotte en Rondeau comes third in the E major Partita."
+    },
+    {
+      "id": "siciliana",
+      "bwv": 1001,
+      "prompt": "Which movement turns to a major key in the G minor Sonata?",
+      "choices": [
+        "Fugue",
+        "Siciliana"
+      ],
+      "answer": "Siciliana",
+      "note": "The Siciliana is the only movement in a major key in this sonata."
+    },
+    {
+      "id": "variation",
+      "bwv": 1004,
+      "prompt": "What keeps returning under the variations of the Chaconne?",
+      "choices": [
+        "A bass pattern",
+        "A sung refrain"
+      ],
+      "answer": "A bass pattern",
+      "note": "A recurring four-bar bass idea underlies the variations for solo violin."
+    },
+    {
+      "id": "study-1",
+      "bwv": 1002,
+      "prompt": "What follows each dance in the B minor Partita?",
+      "choices": [
+        "A fugue",
+        "A reprise with continuo",
+        "A Double",
+        "A chorale"
+      ],
+      "answer": "A Double",
+      "note": "Each Double traces its dance’s harmonic outline with new figuration. Try following the bass while the surface changes."
+    },
+    {
+      "id": "study-2",
+      "bwv": 1003,
+      "prompt": "What keeps the pulse beneath the singing line of the A minor Andante?",
+      "choices": [
+        "A second violin",
+        "Repeated lower notes",
+        "A continuo cello",
+        "An open-string tremolo throughout"
+      ],
+      "answer": "Repeated lower notes",
+      "note": "One bow has to sustain the upper melody while articulating a separate, steady pulse below it."
+    },
+    {
+      "id": "study-3",
+      "bwv": 1005,
+      "prompt": "Which of the three solo violin sonatas has the longest fugue by measure count?",
+      "choices": [
+        "C major",
+        "A minor",
+        "G minor",
+        "They have the same length"
+      ],
+      "answer": "C major",
+      "note": "The C major fugue spans 354 measures. Listen for the subject returning upside down."
+    },
+    {
+      "id": "study-4",
+      "bwv": 1004,
+      "prompt": "Which dance comes immediately before the Chaconne?",
+      "choices": [
+        "Sarabanda",
+        "Corrente",
+        "Allemanda",
+        "Gigue"
+      ],
+      "answer": "Gigue",
+      "note": "A lively Gigue might have ended a conventional suite. Here it leads to the largest movement of the set."
+    },
+    {
+      "id": "study-5",
+      "bwv": 1006,
+      "prompt": "Which dance comes between the Preludio and the Gavotte en Rondeau?",
+      "choices": [
+        "Gigue",
+        "Menuet I",
+        "Loure",
+        "Bourrée"
+      ],
+      "answer": "Loure",
+      "note": "The Loure trades the Preludio’s steady stream of notes for a slower, lilting dance."
+    },
+    {
+      "id": "study-6",
+      "bwv": 1001,
+      "prompt": "What comes immediately after the opening Adagio?",
+      "choices": [
+        "Siciliana",
+        "Fuga",
+        "Presto",
+        "Allemanda"
+      ],
+      "answer": "Fuga",
+      "note": "The free ornamentation of the first movement gives way to a compact fugue with a sharply profiled subject."
+    },
+    {
+      "id": "study-7",
+      "bwv": 1002,
+      "prompt": "Which dance closes the B minor Partita together with its Double?",
+      "choices": [
+        "Tempo di Borea",
+        "Giga",
+        "Gavotte",
+        "Loure"
+      ],
+      "answer": "Tempo di Borea",
+      "note": "The final pair uses the pulse of a bourrée. Its Double keeps the underlying dance while changing the figuration."
+    },
+    {
+      "id": "study-8",
+      "bwv": 1003,
+      "prompt": "What is the opening movement of the A minor Sonata called?",
+      "choices": [
+        "Largo",
+        "Adagio",
+        "Andante",
+        "Grave"
+      ],
+      "answer": "Grave",
+      "note": "The Grave introduces the work with elaborate flourishes and chords. The Andante comes after the fugue."
+    },
+    {
+      "id": "study-9",
+      "bwv": 1005,
+      "prompt": "Which key does the Largo of the C major Sonata move into?",
+      "choices": [
+        "G major",
+        "A minor",
+        "F major",
+        "D minor"
+      ],
+      "answer": "F major",
+      "note": "The quiet Largo turns to the subdominant before the Allegro assai returns to C major."
+    },
+    {
+      "id": "study-10",
+      "bwv": 1006,
+      "prompt": "What playing technique gives the Preludio its flashing changes of string color?",
+      "choices": [
+        "Left-hand pizzicato",
+        "Bariolage",
+        "Col legno",
+        "Scordatura"
+      ],
+      "answer": "Bariolage",
+      "note": "Rapid crossings between strings let an open string ring against moving notes on another string."
+    },
+    {
+      "id": "study-11",
+      "bwv": 1043,
+      "prompt": "In the Double Concerto’s slow movement, what do the two solo violins do?",
+      "choices": [
+        "Trade overlapping melodic lines",
+        "Play the entire tune in unison",
+        "Alternate unaccompanied cadenzas",
+        "Play only pizzicato"
+      ],
+      "answer": "Trade overlapping melodic lines",
+      "note": "The two parts take turns leading and answering while the ensemble supplies a gently rocking foundation."
+    },
+    {
+      "id": "study-12",
+      "bwv": 1043,
+      "prompt": "For which instruments did Bach later adapt the two solo parts of this D minor concerto?",
+      "choices": [
+        "Two flutes",
+        "Viola and cello",
+        "Two oboes",
+        "Two harpsichords"
+      ],
+      "answer": "Two harpsichords",
+      "note": "The later version, BWV 1062, moves down a whole tone to C minor."
+    }
+  ]
+}
